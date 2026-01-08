@@ -1,0 +1,601 @@
+/* $Id: local-sample.css,v 1.1.2.1 2010/01/11 00:08:12 sociotech Exp $ */
+
+/****************************/
+/* LOCAL CSS                */
+/****************************/
+
+/* Put your custom CSS and CSS overrides in this file and  */
+/* rename it local.css.  By restricting your CSS changes   */
+/* to local.css, your changes will not be overwritten when */
+/* upgrading to a new version of this theme.  You can also */
+/* use a local-rtl.css file for the equivalent in RTL.     */
+
+/* Steps to activate local.css:                       */
+/* 1. Add your custom CSS to this file                */
+/* 2. Rename this file to local.css                   */
+/* 3. Clear cached data at admin/settings/performance */
+
+html {
+	background: #EBEBEB;
+}
+
+.font-size-12 {
+    font-size: 90%;
+}
+
+#header-group {
+	background: #FFF;
+	border-top-left-radius: 5px;
+	border-top-right-radius: 5px;	
+	-moz-border-radius-topleft: 5px;
+	-moz-border-radius-topright: 5px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+#header-site-info {
+	float: left;
+	height: 150px;
+	margin-bottom: 0px;
+}
+
+#header-site-info-inner {
+	margin: 0 0;
+}
+
+#logo {
+	margin: 25px 20px;
+}
+
+#secondary-menu {
+	margin: 60px 0px 10px 0px;
+	width: 400px;
+	text-align: right;
+	float: right;
+}
+
+
+/* SEARCH */
+#search-box {
+	width:400px;
+	text-align: right;
+	float: right;
+	clear: right;
+}
+#edit-search-theme-form-header {
+	height: 15px;
+	padding: 2px;
+}
+
+#search_header {
+	color: #FFFFFF;
+	font-weight: bold;
+	background: none repeat scroll 0 0 #005596;
+	border: 2px solid #0095CC;
+	padding: 5px 8px;
+	border-radius: 5px;
+	border-radius: 5px;	
+	-moz-border-radius: 5px;
+	-moz-border-radius: 5px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+#search_header input:hover {
+	border-style: inset;
+}
+
+
+/* END SEARCH */
+
+#primary-menu {
+	background: #005596;
+	margin: 0px;
+	height: 50px;
+	border-top-left-radius: 5px;
+	border-top-right-radius: 5px;	
+	-moz-border-radius-topleft: 5px;
+	-moz-border-radius-topright: 5px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+/* Primary Menu
+/-------------------------------------------------------------- */
+.header-primary-menu-wrapper {
+  background: #455F6F;
+  border-bottom: 5px solid #77909F;
+}
+
+/* visited pseudo selector so IE6 applies text colour */
+.primary-menu-inner ul.menu li a:link,
+.primary-menu-inner ul.menu li a:visited {
+  border-left: 0px solid #27353E;
+  color: #fff;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+/* styles for standard and Superfish primary menu */
+.primary-menu-inner ul.menu li a:focus,
+.primary-menu-inner ul.menu li a:hover,
+.primary-menu-inner ul.menu li:hover a,
+.primary-menu-inner ul.menu li.hover a,
+.primary-menu-inner ul.menu li.active-trail a,
+.primary-menu-inner ul.sf-menu li a:hover,
+.primary-menu-inner ul.sf-menu li:hover a,
+.primary-menu-inner ul.sf-menu li.hover a {
+  background: #fff;
+  color: #54B948;
+}
+
+.primary-menu-inner ul.menu li.active-trail a.active {
+  color: #444;
+}
+
+.primary-menu-inner ul li.last a,
+.primary-menu-inner ul.sf-menu li.last {
+  border-right: 0px solid #27353E;
+}
+
+/* 2nd Level */
+.primary-menu-inner ul.sf-menu li ul {
+  background: #f4f4f4;
+  border-left: 0px solid #dadada;
+}
+
+.primary-menu-inner ul.sf-menu li ul.menu {
+  margin-top:10px;
+  border-bottom: 5px solid #005596;
+  border-left: 0px solid #ddd;
+  border-right: 0px solid #ddd;
+}
+
+.primary-menu-inner ul.sf-menu li ul.menu li {
+  border-bottom: 1px solid #dcdcdc;
+  font-size: 80%;
+  font-weight: normal;
+}
+
+.primary-menu-inner ul.sf-menu ul li.last {
+  border-right: none;
+}
+
+.primary-menu-inner ul.sf-menu li ul.menu a:link,
+.primary-menu-inner ul.sf-menu li ul.menu a:visited {
+  background: none;
+  border-left: none;
+  color: #000;
+}
+
+.primary-menu-inner ul.sf-menu li:hover ul li a:link,
+.primary-menu-inner ul.sf-menu li:hover ul li a:visited,
+.primary-menu-inner ul.sf-menu li.hover ul li a:link,
+.primary-menu-inner ul.sf-menu li.hover ul li a:visited {
+  color: #000;
+}
+
+.primary-menu-inner ul.sf-menu li.last a:link,
+.primary-menu-inner ul.sf-menu li.last a:visited,
+.primary-menu-inner ul.sf-menu li.last ul li a:link,
+.primary-menu-inner ul.sf-menu li.last ul li a:visited {
+  border-right: none;
+}
+
+.primary-menu-inner ul.sf-menu li.sfHover ul.menu li:hover,
+.primary-menu-inner ul.sf-menu li.sfHover ul.menu li a:focus,
+.primary-menu-inner ul.sf-menu li.sfHover ul.menu li a:hover {
+  background: #fff;
+  color: #535353;
+}
+
+/* 3rd Level */
+.primary-menu-inner ul.sf-menu li ul.menu li ul.menu {
+  border-top: 1px solid #dcdcdc;
+}
+
+/* Primary menu - Nolink */
+#primary-menu ul.menu li span.nolink  {
+  border-left: 1px solid #27353E;
+  color: #fff;
+}
+
+#primary-menu ul.menu li span.nolink:hover,
+#primary-menu ul.menu li span.nolink.hover,
+#primary-menu ul.menu li:hover span.nolink,
+#primary-menu ul.menu li.hover span.nolink,
+#primary-menu ul.menu li.active-trail span.nolink,
+#primary-menu ul.sf-menu li.sfHover span.nolink {
+  background: #f4f4f4;
+  color: #535353;
+}
+
+#primary-menu ul.menu li.active-trail span.nolink {
+  color: #444;
+}
+
+#primary-menu ul.sf-menu li.sfHover ul.menu li span.nolink,
+#primary-menu ul.menu li:hover ul.menu li span.nolink,
+#primary-menu ul.menu li.hover ul.menu li span.nolink {
+  color: #444;
+}
+
+#primary-menu ul.menu li:hover ul.menu li span.nolink:hover,
+#primary-menu ul.menu li.hover ul.menu li span.nolink.hover {
+  background: #fff;
+}
+
+
+#main {
+	background: #FFF;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+a {
+	color: #005596;
+}
+
+.sidebar-last-inner,
+.content-group-inner  {
+	padding-top: 10px;
+}
+
+#sidebar-first {
+	background: #005596;
+	border-bottom-left-radius: 5px;
+	border-bottom-right-radius: 5px;	
+	-moz-border-radius-bottomleft: 5px;
+	-moz-border-radius-bottomright: 5px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+
+.sidebar-first-image {
+	border-radius: 5px;
+	border-radius: 5px;	
+	-moz-border-radius: 5px;
+	-moz-border-radius: 5px;
+	-moz-box-shadow: 0 0 5px #111;
+	-webkit-box-shadow: 0 0 5px#111;
+	box-shadow: 0 0 5px #111;
+}
+#sidebar-first li a {
+	color: #FFF;
+}
+
+#sidebar-first a {
+	color: #54B948;
+}
+
+
+#sidebar-first h2 {
+	color: #54B948;
+}
+
+#sidebar-first p {
+	color: #FFF;
+}
+
+.breadcrumbs {
+	display: none;
+}
+
+.content-group h1.title {
+	font-family: "adelle-1","adelle-2",serif;
+	font-weight: 700;
+	font-size: 2.0em;
+	font-style: normal;
+	margin-bottom: 10px;
+	color: #005596;
+	line-height: 1.4em;
+	text-shadow: 2px 2px 2px #AAA;
+}
+
+.content-group h2 {
+	color: #005596;
+	text-shadow: 1px 1px 1px #AAA;
+}
+
+.content-group a {
+	color: #005596;
+}
+
+
+.leftcol {
+	width: 48%;
+	float: left;
+	margin-right: 4%;
+}
+
+.rightcol {
+	width: 48%;
+	float: right;
+}
+
+a.fauxbutton:link, a.fauxbutton:visited { 
+	color: #FFFFFF;
+	font-weight: bold;
+}
+
+a.fauxbutton:hover {
+	border-style: inset;
+}
+
+.fauxbutton {
+	background: none repeat scroll 0 0 #005596;
+    border: 2px solid #0095CC;
+    padding: 5px 8px;
+    border-radius: 5px;
+    border-radius: 5px;	
+    -moz-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -moz-box-shadow: 0 0 5px #888;
+    -webkit-box-shadow: 0 0 5px#888;
+    box-shadow: 0 0 5px #888;
+}
+
+/* FRONTPAGE SLIDER */
+#block-views-frontpage_slider-block_1 .slider img {
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+#block-views-frontpage_slider-block_1 .slider {
+	height: 400px;
+	width: 700px;
+}
+
+#block-views-frontpage_slider-block_1 .text-block {
+	margin-top: 220px;
+	height: 150px;
+	width: 680px;
+	padding: 10px;
+}
+
+#block-views-frontpage_slider-block_1 .text-block-left {
+	float: left;
+	height: 380px;
+	width: 220px;
+	padding: 10px;
+}
+
+#block-views-frontpage_slider-block_1 .text-block-right {
+	float: right;
+	height: 380px;
+	width: 220px;
+	padding: 10px;
+}
+
+#block-views-frontpage_slider-block_1 h2 {
+	font-family: "adelle-1","adelle-2",serif;
+	font-weight: 700;
+	font-size: 2.0em;
+	font-style: normal;
+	line-height: 1.0em;
+	color: #005596;
+}	
+#block-views-frontpage_slider-block_1 p {
+}
+
+.float-left {
+	float: left;
+	margin: 0px 10px 10px 0px;
+}
+
+.float-right {
+	float: right;
+	margin: 0px 0px 10px 10px;
+}
+
+
+.form-submit {
+	color: #FFF;
+	background: none repeat scroll 0 0 #005596;
+	border: 2px solid #0095CC;
+	padding: 5px 8px;
+	border-radius: 5px;
+	border-radius: 5px;	
+	-moz-border-radius: 5px;
+	-moz-border-radius: 5px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+#contact-mail-page input.form-submit {
+    margin-left: 205px;
+    padding: 4px 8px;
+    font-size: 80%;
+}
+
+#profilewrap1 label,
+.form-item label {
+	margin-right: 5px;
+	width: 200px;
+}
+
+#profilewrap1 .form-text,
+#contact-mail-page .form-text {
+	width:350px;
+}
+
+#profilewrap1 .edit-value {
+	margin-left: 0;
+}
+
+#contact-mail-page #edit-message {
+	width:358px;
+	height: 150px;
+	resizable: false;
+}
+
+#edit-copy-wrapper {
+	display: none;
+}
+
+/* BLOG */
+#block-views-News-block_1 {
+	width: 700px;
+}
+
+.field-field-news-image {
+	text-align: center;
+}
+
+.field-field-news-image img {
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+.view-id-News .imagecache-news_icon img {
+	float: left;
+	margin: 0px 10px 10px 0px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+.view-id-News .views-row {
+	margin-bottom: 10px;
+	clear: left;
+	min-height: 110px;
+}
+
+.view-id-News .views-field-title {
+	font-weight: bold;
+}
+
+.view-id-News .views-field-view-node {
+	text-align: right;
+	font-weight: bold;
+}
+
+a.feed-icon img {
+    border: 0 none;
+    margin: 0 0px;
+}
+
+/* END BLOG */
+
+/* WEBFORMS */
+#user-register legend, 
+#node-7.node-type-webform legend {
+	font-weight: bold;
+}
+
+#user-register label, 
+#node-7.node-type-webform label,
+#contact-mail-page label {
+	width: 200px;
+	float: left;
+}
+
+#user-register .description, 
+#node-7.node-type-webform .description {
+	margin-left: 205px;
+}
+
+#user-register .resizable-textarea, 
+#user-register .form-textarea, 
+#node-7 .resizable-textarea,
+#node-7 .form-textarea {
+	width: 330px;
+}
+
+#user-register .option, 
+#node-7.node-type-webform .option { float: left; width: 100px;}
+/* END WEBFORMS */
+
+/* CONTRIBUTION */
+.email-5-section label,
+.amount_other-section label,
+.custom_pre_profile-group label,
+.custom_pre-group .label {
+	width: 200px;
+	margin-right: 10px;
+	float: left;
+	text-align: right;
+}
+
+.crm-section input[type=radio]{
+	margin-right: 5px;
+}
+
+#crm-container .crm-section .label, .crm-section .label {
+    float: none; 
+}
+
+#sidebar-last {
+	background: #0095CC;
+	border-bottom-left-radius: 5px;
+	border-bottom-right-radius: 5px;	
+	-moz-border-radius-bottomleft: 5px;
+	-moz-border-radius-bottomright: 5px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+#likebox-frame{
+ border:2px solid #0095CC;
+ z-index:10;
+ overflow: hidden;
+ position:relative;
+ top:-1px;
+ left:-2px;
+}
+#likebox-frame iframe{
+  left:-5px;
+  overflow:hidden;
+  position:relative;
+  top:-1px;
+}
+
+#likebox-frame .name {
+	color: #FFF;
+}
+
+#footer {
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+	font-size: 80%;
+}
+
+#footer h2 {
+	font-size: 2em;
+}
+
+#footer .block {
+	background: #DDD;
+	padding-top: 10px;
+	margin-bottom: 0px;
+}
+
+#footer-message {
+	text-align: center;
+	height: 80px;
+	background: #005596;
+	border-radius: 5px;
+	border-radius: 5px;	
+	-moz-border-radius: 5px;
+	-moz-border-radius: 5px;
+	-moz-box-shadow: 0 0 5px #888;
+	-webkit-box-shadow: 0 0 5px#888;
+	box-shadow: 0 0 5px #888;
+}
+
+#footer-message-text {
+	color: #FFF;
+	font-size: 80%;
+	margin-top: 10px;
+}
